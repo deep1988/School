@@ -1,4 +1,4 @@
-# [CAMPAIGN NAME]
+# School
 
 **Helping children in India's government schools learn in safe, well-equipped classrooms.**
 
